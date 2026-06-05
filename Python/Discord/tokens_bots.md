@@ -1,0 +1,10 @@
+mod_01
+
+ID do aplicativo
+1511057247126421718
+
+Chave pública
+a39d5d10941b051ebf9d63eaa0029174f22fbde3498bbdf547cf567f439bc73f
+
+Token
+MTUxMTA1NzI0NzEyNjQyMTcxOA.GA9Lau.uzwmsnhK67LsuPNgDUAq1kGyR4mFP1ufs1hRek
